@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - One Event</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+        body { font-family: Arial, sans-serif; }
+
+        /* NAVBAR */
+        .navbar-brand span { color: #e91e63; font-size: 35px; font-weight: bold; }
+        .navbar-brand small { margin-top: -10px; display: block; }
+
+        /* HERO SECTION */
+        .hero {
+            background: url('https://images.pexels.com/photos/3641055/pexels-photo-3641055.jpeg') center/cover no-repeat;
+            height: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .hero h1 { font-size: 40px; font-weight: 700; }
+        .hero p { font-size: 20px; margin-top: 10px; }
+
+        /* CONTACT FORM */
+        .contact-box input, .contact-box textarea {
+            background: #f8f8f8;
+            border: 1px solid #ddd;
+            padding: 10px;
+        }
+        .contact-box button {
+            background: #555;
+            color: white;
+            padding: 10px;
+            width: 150px;
+            border: none;
+        }
+
+        /* CARD SECTION */
+        .dream-card {
+            background: #f5f5f5;
+            padding: 25px;
+            border-radius: 5px;
+        }
+        .dream-card img {
+            width: 100%; border-radius: 5px;
+        }
+        .dream-card button {
+            border: 1px solid black;
+            padding: 8px 18px;
+            background: white;
+        }
+
+        /* FOOTER */
+        footer { background: #fafafa; padding: 50px 0; }
+        .footer-logo span { color: #e91e63; font-size: 35px; font-weight: bold; }
+        .footer-logo small { display: block; margin-top: -10px; }
+        .footer-section h6 { font-weight: bold; margin-bottom: 15px; }
+        .footer-section a { display: block; color: #444; margin-bottom: 6px; text-decoration: none; }
+        .footer-section a:hover { color: #e91e63; }
+        .live-chat-btn { border: 1px solid black; padding: 8px 18px; }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm px-4 py-3">
+    <a class="navbar-brand" href="#">
+        <span>One</span><br>
+        <small>Event</small>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-4">
+            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="venue.html" class="nav-link">Venue</a></li>
+            <li class="nav-item"><a href="suppliers.html" class="nav-link">Suppliers</a></li>
+            <li class="nav-item"><a href="media.html" class="nav-link">Media</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link active fw-bold">Contact Us</a></li>
+            <li class="nav-item"><a href="login.html" class="nav-link">Login</a></li>
+            <li class="nav-item"><a href="signup.html" class="nav-link">Sign Up</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>We bring<br> dream weddings<br> to life!</h1>
+    </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<div class="container my-5">
+    <div class="row">
+        <!-- FORM -->
+        <div class="col-md-6">
+            <h3 class="fw-bold mb-4">Say Hello!</h3>
+            <div class="contact-box">
+                <div class="mb-3"><input class="form-control" placeholder="Full Name"></div>
+                <div class="mb-3"><input class="form-control" placeholder="Contact Number"></div>
+                <div class="mb-3"><input class="form-control" placeholder="Email Address"></div>
+                <div class="mb-3"><textarea class="form-control" rows="5" placeholder="Enter Your Message"></textarea></div>
+                <button>Submit</button>
+            </div>
+        </div>
+
+        <!-- INFO TEXT -->
+        <div class="col-md-6">
+            <h6 class="fw-bold">Vendors</h6>
+            <p>If you're an engaged vendor or business looking to partner with OneEvent for press, please email: vendor@oneevent.com</p>
+
+            <h6 class="fw-bold">Marketing Collaborations</h6>
+            <p>Collaborate with us for sponsored content, social media promotion, and partnership ideas.</p>
+
+            <h6 class="fw-bold">Wedding Submissions</h6>
+            <p>Share your beautiful wedding story with us. Email photos + story to: submissions@oneevent.com</p>
+
+            <h6 class="fw-bold">Careers</h6>
+            <p>If you have a passion for weddings & creativity, email us at careers@oneevent.com</p>
+
+            <h6 class="fw-bold">Customers</h6>
+            <p>If you have inquiries our personal team is ready to help. Email: support@oneevent.com</p>
+        </div>
+    </div>
+</div>
+
+<!-- CARD SECTION -->
+<div class="container my-4">
+    <div class="dream-card row align-items-center">
+        <div class="col-md-4">
+            <img src="https://images.pexels.com/photos/265947/pexels-photo-265947.jpeg" />
+        </div>
+        <div class="col-md-8">
+            <h4 class="fw-bold mb-3">Your Dreams, Our Dreams...</h4>
+            <p>We love to hear from our precious users.<br>For any feedback or queries simply write in to us.</p>
+            <button>Write Now</button>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 footer-logo">
+                <span>One</span>
+                <small>Event</small>
+                <p class="mt-3 fw-bold">Social Media</p>
+                <p>
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-instagram ms-2"></i>
+                    <i class="bi bi-twitter ms-2"></i>
+                    <i class="bi bi-linkedin ms-2"></i>
+                </p>
+            </div>
+
+            <div class="col-md-2 footer-section">
+                <h6>Venues</h6>
+                <a href="#">Chennai</a>
+                <a href="#">Mumbai</a>
+                <a href="#">Dubai</a>
+                <a href="#">Delhi</a>
+                <a href="#">Madurai</a>
+                <a href="#">Kanyakumari</a>
+            </div>
+
+            <div class="col-md-2 footer-section">
+                <h6>Suppliers</h6>
+                <a href="#">Photographers</a>
+                <a href="#">Decorators</a>
+                <a href="#">Wedding Planners</a>
+                <a href="#">Choreographers</a>
+                <a href="#">Designers</a>
+                <a href="#">Makeup Artists</a>
+            </div>
+
+            <div class="col-md-2 footer-section">
+                <h6>Quick Links</h6>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+
+            <div class="col-md-3 footer-section">
+                <h6>Newsletter</h6>
+                <p>Subscribe to get latest media updates</p>
+                <button class="live-chat-btn">Live Chat</button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

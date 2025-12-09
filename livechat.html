@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Event - Chat Page</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #fafaf3;   /* cream white like screenshot */
+            font-family: 'Poppins', sans-serif;
+            height: 100vh;
+        }
+
+        /* HEADER */
+        .nav-link {
+            color: #000 !important;
+            font-weight: 500;
+            margin-left: 20px;
+        }
+
+        .download-btn {
+            background: #28a745;
+            color: white;
+            padding: 8px 25px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* CENTER LOGO */
+        .logo-box img {
+            width: 260px;
+            border-radius: 8px;
+        }
+
+        /* CHAT BUTTON */
+        .chat-btn {
+            background: #28a745;
+            color: #fff;
+            padding: 10px 35px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+        }
+
+        .download-text {
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        .download-text a {
+            color: #2979ff;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<nav class="navbar navbar-expand-lg py-3">
+    <div class="container">
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="menu">
+            <ul class="navbar-nav">
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Features</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Chat</a></li>
+                        <li><a class="dropdown-item" href="#">Privacy</a></li>
+                        <li><a class="dropdown-item" href="#">Media</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a class="nav-link" href="#">Privacy</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Help Center</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">For Business</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Apps</a></li>
+
+            </ul>
+        </div>
+
+        <a href="#" class="download-btn">Download</a>
+    </div>
+</nav>
+
+<!-- CENTER CONTENT -->
+<div class="d-flex flex-column justify-content-center align-items-center text-center" style="margin-top: 60px;">
+
+    <div class="logo-box mb-4">
+        <img src="https://via.placeholder.com/260x120?text=One+Event" alt="One Event Logo">
+    </div>
+
+    <button class="chat-btn mb-3">Continue With Chat</button>
+
+    <p class="download-text">
+        Don’t have WhatsApp yet?<br>
+        <a href="#">Download</a>
+    </p>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
